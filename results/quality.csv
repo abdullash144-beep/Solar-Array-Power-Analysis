@@ -1,0 +1,25 @@
+,type,missing,sentinel,valid
+P1 (Protons/cm^2 - s^-1 - sr),float64,868,4,7769
+P5 (Protons/cm^2 - s^-1 - sr),float64,868,4,7769
+P10 (Protons/cm^2 - s^-1 - sr),float64,868,4,7769
+P30 (Protons/cm^2 - s^-1 - sr),float64,868,4,7769
+P50 (Protons/cm^2 - s^-1 - sr),float64,868,4,7769
+P100 (Protons/cm^2 - s^-1 - sr),float64,868,4,7769
+E_8 (Electrons/cm^2 - s^-1 - sr),float64,868,7773,0
+E2_0 (Electrons/cm^2 - s^-1 - sr),float64,868,2,7771
+E4_0 (Electrons/cm^2 - s^-1 - sr),float64,868,7773,0
+Proton density (particles/cm³),float64,1,292,8348
+Proton Temp (Kelvin),float64,1,292,8348
+SW_density (p/cc),float64,0,0,8641
+SW_speed (km/s),float64,0,0,8641
+SW_temperature (K),float64,0,0,8641
+AE,float64,1,0,8640
+AL,float64,1,0,8640
+AU,float64,1,0,8640
+SYM_D,float64,1,0,8640
+SYM_H,float64,1,0,8640
+ASY_D,float64,1,0,8640
+ASY_H,float64,1,0,8640
+BGSEc._1 (nT),float64,1,0,8640
+BGSEc._2 (nT),float64,1,0,8640
+BGSEc._3 (nT),float64,1,0,8640
